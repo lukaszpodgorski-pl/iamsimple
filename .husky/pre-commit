@@ -1,0 +1,21 @@
+echo "🔒 Uruchamianie sprawdzenia bezpieczeństwa przed commitem..."
+
+# Sprawdź czy package-lock.json został zmieniony
+if git diff --cached --name-only | grep -q "package-lock.json"; then
+  echo "📦 Wykryto zmiany w package-lock.json - uruchamiam npm audit..."
+  npm audit --audit-level=high || {
+    echo "❌ npm audit wykrył podatności!"
+    echo "Uruchom 'npm audit fix' aby naprawić automatycznie lub 'npm audit' aby zobaczyć szczegóły"
+    exit 1
+  }
+  echo "✅ Brak krytycznych podatności"
+fi
+
+# Uruchom testy
+echo "🧪 Uruchamianie testów..."
+npm test -- --run || {
+  echo "❌ Testy nie przeszły!"
+  exit 1
+}
+
+echo "✅ Wszystkie sprawdzenia zakończone sukcesem!"

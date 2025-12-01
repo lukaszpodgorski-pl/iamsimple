@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' http: ws: https:;">
+    <title>I am Simple - AI Desktop Assistant</title>
+    <script>
+      // Apply theme immediately to prevent flash
+      (function() {
+        try {
+          const settings = localStorage.getItem('appSettings');
+          const theme = settings ? JSON.parse(settings).theme : null;
+          
+          // Only add dark class if explicitly set to dark or system prefers dark
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (theme === 'system') {
+            const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            if (systemPrefersDark) {
+              document.documentElement.classList.add('dark');
+            }
+          } else if (!theme) {
+            // First time - use dark as default
+            document.documentElement.classList.add('dark');
+          }
+          // If theme === 'light', don't add dark class (light mode)
+        } catch (error) {
+          // Default to dark theme on error
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

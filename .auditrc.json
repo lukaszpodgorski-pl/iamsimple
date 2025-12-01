@@ -1,0 +1,9 @@
+{
+  "low": true,
+  "moderate": true,
+  "high": true,
+  "critical": true,
+  "report": true,
+  "summary": true,
+  "exclude": ["GHSA-x7hr-w5r2-h6wg"]
+}

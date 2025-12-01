@@ -1,0 +1,387 @@
+@import "tailwindcss";
+
+:root {
+  /* Background Colors */
+  --bg-primary: rgb(255 255 255);
+  --bg-secondary: rgb(249 250 251);
+  --bg-tertiary: rgb(243 244 246);
+  --bg-hover: rgb(229 231 235);
+  --bg-active: rgb(209 213 219);
+  
+  /* Text Colors */
+  --text-primary: rgb(17 24 39);
+  --text-secondary: rgb(75 85 99);
+  --text-tertiary: rgb(107 114 128);
+  --text-muted: rgb(156 163 175);
+  
+  /* Border Colors */
+  --border-primary: rgb(229 231 235);
+  --border-secondary: rgb(209 213 219);
+  --border-tertiary: rgb(156 163 175);
+  
+  /* Input/Form Colors */
+  --input-bg: rgb(255 255 255);
+  --input-border: rgb(209 213 219);
+  --input-text: rgb(17 24 39);
+  --input-placeholder: rgb(156 163 175);
+  
+  /* Dropdown/Modal Colors */
+  --dropdown-bg: rgb(255 255 255);
+  --dropdown-hover: rgb(243 244 246);
+  --dropdown-active: rgb(229 231 235);
+  
+  /* Component specific */
+  --card-bg: rgb(255 255 255);
+  --card-border: rgb(229 231 235);
+  
+  /* Accent Colors - Blue (Primary) */
+  --accent-primary: rgb(37 99 235);
+  --accent-primary-hover: rgb(29 78 216);
+  --accent-primary-light: rgb(59 130 246);
+  --accent-primary-lighter: rgb(96 165 250);
+  --accent-primary-lightest: rgb(147 197 253);
+  --accent-primary-bg: rgb(219 234 254);
+  --accent-primary-bg-subtle: rgba(37 99 235 / 0.1);
+  --accent-primary-border: rgb(59 130 246);
+  
+  /* Success Colors - Green */
+  --success: rgb(34 197 94);
+  --success-hover: rgb(22 163 74);
+  --success-light: rgb(74 222 128);
+  --success-lighter: rgb(134 239 172);
+  --success-lightest: rgb(187 247 208);
+  --success-bg: rgba(34 197 94 / 0.1);
+  --success-bg-strong: rgba(22 101 52 / 0.2);
+  --success-border: rgb(22 163 74);
+  --success-text: rgb(74 222 128);
+  --success-text-dark: rgb(134 239 172);
+  
+  /* Warning Colors - Yellow */
+  --warning: rgb(234 179 8);
+  --warning-hover: rgb(202 138 4);
+  --warning-light: rgb(250 204 21);
+  --warning-lighter: rgb(253 224 71);
+  --warning-lightest: rgb(254 240 138);
+  --warning-bg: rgba(234 179 8 / 0.1);
+  --warning-bg-strong: rgba(113 63 18 / 0.2);
+  --warning-border: rgb(202 138 4);
+  --warning-text: rgb(250 204 21);
+  --warning-text-dark: rgb(253 224 71);
+  
+  /* Error/Danger Colors - Red */
+  --error: rgb(239 68 68);
+  --error-hover: rgb(220 38 38);
+  --error-light: rgb(248 113 113);
+  --error-lighter: rgb(252 165 165);
+  --error-lightest: rgb(254 202 202);
+  --error-bg: rgba(239 68 68 / 0.1);
+  --error-bg-strong: rgba(127 29 29 / 0.2);
+  --error-border: rgb(220 38 38);
+  --error-text: rgb(248 113 113);
+  --error-text-dark: rgb(252 165 165);
+  
+  /* Info Colors - Purple */
+  --info: rgb(147 51 234);
+  --info-hover: rgb(126 34 206);
+  --info-light: rgb(168 85 247);
+  --info-lighter: rgb(192 132 252);
+  --info-lightest: rgb(216 180 254);
+  --info-bg: rgba(147 51 234 / 0.1);
+  --info-bg-strong: rgba(88 28 135 / 0.2);
+  --info-border: rgb(126 34 206);
+  --info-text: rgb(168 85 247);
+  --info-text-dark: rgb(192 132 252);
+  
+  /* Orange Accent */
+  --orange: rgb(249 115 22);
+  --orange-hover: rgb(234 88 12);
+  --orange-light: rgb(251 146 60);
+  --orange-lighter: rgb(253 186 116);
+  --orange-bg: rgba(249 115 22 / 0.3);
+  --orange-text: rgb(251 146 60);
+  
+  /* Scrollbar Colors */
+  --scrollbar-track: rgb(229 231 235);
+  --scrollbar-thumb: rgb(156 163 175);
+  --scrollbar-thumb-hover: rgb(107 114 128);
+  
+  /* Code/Markdown Colors */
+  --code-bg: rgb(243 244 246);
+  --code-text: rgb(37 99 235);
+  --code-border: rgb(229 231 235);
+  
+  /* Special Effects */
+  --overlay-bg: rgba(0 0 0 / 0.5);
+  --glass-bg: rgba(255 255 255 / 0.05);
+  --glass-border: rgba(255 255 255 / 0.1);
+  
+  /* Status Indicators */
+  --status-online: rgb(34 197 94);
+  --status-offline: rgb(239 68 68);
+  --status-checking: rgb(234 179 8);
+}
+
+html.dark {
+  /* Background Colors */
+  --bg-primary: rgb(17 24 39);
+  --bg-secondary: rgb(31 41 55);
+  --bg-tertiary: rgb(55 65 81);
+  --bg-hover: rgb(75 85 99);
+  --bg-active: rgb(107 114 128);
+  
+  /* Text Colors */
+  --text-primary: rgb(243 244 246);
+  --text-secondary: rgb(209 213 219);
+  --text-tertiary: rgb(156 163 175);
+  --text-muted: rgb(107 114 128);
+  
+  /* Border Colors */
+  --border-primary: rgb(55 65 81);
+  --border-secondary: rgb(75 85 99);
+  --border-tertiary: rgb(107 114 128);
+  
+  /* Input/Form Colors */
+  --input-bg: rgb(31 41 55);
+  --input-border: rgb(55 65 81);
+  --input-text: rgb(243 244 246);
+  --input-placeholder: rgb(107 114 128);
+  
+  /* Dropdown/Modal Colors */
+  --dropdown-bg: rgb(31 41 55);
+  --dropdown-hover: rgb(55 65 81);
+  --dropdown-active: rgb(75 85 99);
+  
+  /* Component specific */
+  --card-bg: rgb(31 41 55);
+  --card-border: rgb(55 65 81);
+  
+  /* Scrollbar Colors */
+  --scrollbar-track: rgb(17 24 39);
+  --scrollbar-thumb: rgb(55 65 81);
+  --scrollbar-thumb-hover: rgb(75 85 99);
+  
+  /* Code/Markdown Colors */
+  --code-bg: rgb(31 41 55);
+  --code-text: rgb(96 165 250);
+  --code-border: rgb(55 65 81);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Scrollbar styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 0.5rem;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: var(--scrollbar-track);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+/* Typing indicator - kept because it's used */
+.typing-indicator span {
+  animation: blink 1.4s infinite both;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes blink {
+  0%, 80%, 100% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+/* Markdown styles */
+.markdown {
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-size: 0.875rem;
+}
+
+.markdown h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.markdown h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.markdown h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown p {
+  margin-bottom: 1rem;
+}
+
+.markdown ul, .markdown ol {
+  margin-bottom: 1rem;
+  margin-left: 1.5rem;
+}
+
+.markdown li {
+  margin-bottom: 0.5rem;
+}
+
+.markdown code {
+  background-color: var(--code-bg);
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.8125rem;
+  font-family: ui-monospace, monospace;
+  color: var(--code-text);
+}
+
+.markdown pre {
+  background-color: var(--code-bg);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+}
+
+.markdown pre code {
+  background-color: transparent;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: 0.8125rem;
+}
+
+.markdown blockquote {
+  border-left: 4px solid var(--accent-primary-light);
+  padding-left: 1rem;
+  font-style: italic;
+  margin: 1rem 0;
+  color: var(--text-tertiary);
+}
+
+.markdown a {
+  color: var(--accent-primary-lighter);
+  text-decoration: underline;
+}
+
+.markdown a:hover {
+  color: var(--accent-primary-lightest);
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid var(--border-secondary);
+  padding: 0.5rem 1rem;
+}
+
+.markdown th {
+  background-color: var(--bg-tertiary);
+  font-weight: 600;
+}
+
+/* Utility classes - removed backdrop-blur from glass */
+.glass {
+  background-color: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+}
+
+.btn-primary {
+  background-color: var(--accent-primary);
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  font-size: 0.875rem;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-primary-hover);
+}
+
+.btn-secondary {
+  background-color: var(--bg-tertiary);
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  font-size: 0.875rem;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-hover);
+}
+
+.input-field {
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: var(--input-text);
+  font-size: 0.875rem;
+}
+
+.input-field:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent-primary-light);
+  border-color: transparent;
+}
+
+/* Performance: Use will-change for frequently animated elements */
+.custom-scrollbar {
+  will-change: scroll-position;
+}
+
+/* Performance: Optimize transitions */
+button, a {
+  will-change: auto;
+}
